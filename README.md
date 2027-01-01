@@ -21,6 +21,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.4.0 | [`v1.4.0`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/tree/v1.4.0) | [`503e76d`](https://github.com/cbrgm/pr-size-labeler-action/commit/503e76dd1fa75f044f303a7d1460f5e2f396df01) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/blob/v1.4.0/HARDENING.md) |
 | v1.4.1 | [`v1.4.1`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/tree/v1.4.1) | [`371213a`](https://github.com/cbrgm/pr-size-labeler-action/commit/371213a8a3de4b4c8f107ec8adcbb7ca293e970f) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/blob/v1.4.1/HARDENING.md) |
 | v1.4.2 | [`v1.4.2`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/tree/v1.4.2) | [`f5c8c51`](https://github.com/cbrgm/pr-size-labeler-action/commit/f5c8c510e089e72b67eb2bf04995ba45b546d7e4) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/blob/v1.4.2/HARDENING.md) |
+| v1.4.3 | [`v1.4.3`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/tree/v1.4.3) | [`0fc6f72`](https://github.com/cbrgm/pr-size-labeler-action/commit/0fc6f727f778abcaf265196b4dbde59541eb625c) | [`HARDENING.md`](https://github.com/chainguard-actions/cbrgm-pr-size-labeler-action/blob/v1.4.3/HARDENING.md) |
 
 ## Privacy
 
